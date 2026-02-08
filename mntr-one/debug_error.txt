@@ -1,0 +1,28 @@
+---------------------------------------------------
+DEBUG SCRIPT
+Raw env DATABASE_URL: mongodb+srv://sai:sai@cluster0.40ghmo4.mongodb.net/mntr?appName=Cluster0
+---------------------------------------------------
+Attempting to connect with mongoose...
+❌ MongoDB connection failed
+DNSException: querySrv ECONNREFUSED _mongodb._tcp.cluster0.40ghmo4.mongodb.net
+{
+  "code": "ECONNREFUSED",
+  "syscall": "querySrv",
+  "hostname": "_mongodb._tcp.cluster0.40ghmo4.mongodb.net",
+  "errno": 11,
+  "name": "DNSException"
+}
+---------------------------------------------------
+DEBUG SCRIPT
+Raw env DATABASE_URL: mongodb+srv://sai:sai@cluster0.40ghmo4.mongodb.net/mntr?appName=Cluster0
+---------------------------------------------------
+Attempting to connect with mongoose...
+❌ MongoDB connection failed
+DNSException: querySrv ECONNREFUSED _mongodb._tcp.cluster0.40ghmo4.mongodb.net
+{
+  "code": "ECONNREFUSED",
+  "syscall": "querySrv",
+  "hostname": "_mongodb._tcp.cluster0.40ghmo4.mongodb.net",
+  "errno": 11,
+  "name": "DNSException"
+}
